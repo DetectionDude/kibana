@@ -43,3 +43,35 @@ export const getEndpointInventoryCountsPublicStepDefinition = createPublicStepDe
 export const finalizeTroubleshootingDiagnosisPublicStepDefinition = createPublicStepDefinition({
   ...finalizeTroubleshootingDiagnosisStepCommonDefinition,
 });
+
+import {
+  getEndpointPolicyFieldReferenceStepCommonDefinition,
+  listEndpointPoliciesStepCommonDefinition,
+  getEndpointPolicyStepCommonDefinition,
+  getEndpointPolicyBaselineStepCommonDefinition,
+  compareEndpointPoliciesStepCommonDefinition,
+  getEndpointPolicyRolloutStatusStepCommonDefinition,
+  assessEndpointPolicyChangeStepCommonDefinition,
+} from '../../../../common/workflows/step_types/endpoint/policies/steps';
+
+export const getEndpointPolicyFieldReferencePublicStepDefinition = createPublicStepDefinition({
+  ...getEndpointPolicyFieldReferenceStepCommonDefinition,
+});
+export const listEndpointPoliciesPublicStepDefinition = createPublicStepDefinition({
+  ...listEndpointPoliciesStepCommonDefinition,
+});
+export const getEndpointPolicyPublicStepDefinition = createPublicStepDefinition({
+  ...getEndpointPolicyStepCommonDefinition,
+});
+export const getEndpointPolicyBaselinePublicStepDefinition = createPublicStepDefinition({
+  ...getEndpointPolicyBaselineStepCommonDefinition,
+});
+export const compareEndpointPoliciesPublicStepDefinition = createPublicStepDefinition({
+  ...compareEndpointPoliciesStepCommonDefinition,
+});
+export const getEndpointPolicyRolloutStatusPublicStepDefinition = createPublicStepDefinition({
+  ...getEndpointPolicyRolloutStatusStepCommonDefinition,
+});
+export const assessEndpointPolicyChangePublicStepDefinition = createPublicStepDefinition({
+  ...assessEndpointPolicyChangeStepCommonDefinition,
+});
